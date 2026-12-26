@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.png" alt="blk-wisp Repository Banner" width="100%">
+  <img src="img/banner.png" alt="blk-wisp Repository Banner" width="100%">
 </p>
 
 <p align="center">
